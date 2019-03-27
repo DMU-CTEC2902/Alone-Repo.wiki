@@ -6,4 +6,5 @@ Another issue was making the add, edit, delete, create and view details works.. 
 
 Adding more to this we stuck a little bit while creating the actors and directors page as it wasn't showing up on the actual website but at the end we've get it solved. 
 
+We've supported each other with coding so we all made a commit with the code and designing the website in a way that make it easy to the user to look at and deal with. 
 
